@@ -328,7 +328,6 @@ src="https://raw.githubusercontent.com/FaziOps/FaziOps/output/github-contributio
 </div>
 
 
-
 ---
 
 # ⚡ Quick Overview
@@ -378,8 +377,6 @@ If you enjoy my projects,
 💡 Share ideas
 
 ---
-
-
 
 <div align="center">
 
