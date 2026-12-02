@@ -44,7 +44,6 @@ Current Focus:
 
 ---
 
-
 # 💻 Tech Stack
 
 ## 📱 Mobile Development
