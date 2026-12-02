@@ -384,4 +384,3 @@ If you enjoy my projects,
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,100:00C9A7&height=120&section=footer"/>
 
 </div>
-
