@@ -215,7 +215,6 @@ Current Focus:
 
 ---
 
-
 <div align="center">
 
 <picture>
