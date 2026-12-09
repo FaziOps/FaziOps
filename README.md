@@ -41,7 +41,6 @@ Current Focus:
   - Backend Development
   - App Development
 ```
-
 ---
 
 # 💻 Tech Stack
