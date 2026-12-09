@@ -259,7 +259,6 @@ src="https://raw.githubusercontent.com/FaziOps/FaziOps/output/github-contributio
 
 ---
 
-
 # 💡 Fun Facts
 
 ```text
