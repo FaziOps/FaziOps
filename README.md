@@ -175,9 +175,6 @@ Current Focus:
 
 ---
 
-### 📍 Favorite Places
-
-> Flutter • Google Maps • Image Picker • Location Services
 
 ---
 ### 🤖 AI Chatbot
